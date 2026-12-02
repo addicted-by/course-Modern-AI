@@ -101,14 +101,6 @@ lectures:
     resources:
       - raw/lectures/01_intro/assets/tools_showcase/**
 
-  - number: 11
-    module: M1
-    title: "Code Agents. Workflow."
-    source: raw/lectures/01_intro/lecture01_tools_final_v2.qmd
-    html: raw/lectures/01_intro/lecture01_tools_final_v2.html
-    pdf: raw/lectures/01_intro/lecture01_tools_final_v2.pdf
-    pptx: raw/lectures/01_intro/lecture01_tools_final_v2.pptx
-
   - number: 12
     module: M2
     title: "Decompositions & Applications"
