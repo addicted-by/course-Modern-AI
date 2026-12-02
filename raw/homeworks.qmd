@@ -1,14 +1,48 @@
 ---
 title: "Homeworks"
-subtitle: "Assignments & Independent Practice"
 toc: false
 ---
 
-Practice the ideas from lectures and seminars through independent assignments.
-
-## Assignments
-
-No homework assignments have been published yet. Assignment briefs, deadlines and submission instructions will appear here as they become available.
-
-[Browse lectures](lectures.qmd){.course-button}
-[Explore seminars](seminars.qmd){.course-button .course-button-secondary}
+```{=html}
+<div class="course-lecture-table-wrap" role="region" aria-label="Homework materials" tabindex="0">
+  <table class="course-lecture-table" aria-label="Homework materials">
+    <thead>
+      <tr>
+        <th scope="col">Homework</th>
+        <th scope="col">Reference notebooks</th>
+        <th scope="col">Kaggle</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row"><span class="course-material-number">01</span></th>
+        <td><a href="seminars/01_svd/seminar01-svd.ipynb" download data-noresolveinput="true">SVD seminar notebook</a></td>
+        <td>
+          <div class="course-material-actions course-material-actions-seminar">
+            <a class="course-button course-material-link" href="https://www.kaggle.com/t/f29d5260405c4f39a70f4e195aeb3a65">Competition ↗</a>
+            <span class="course-material-unavailable">Notebook: TBA</span>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="course-material-number">02</span></th>
+        <td>
+          <ul class="list-unstyled mb-0" aria-label="Project notebooks">
+            <li><a href="lectures/01_intro/project_pages/notebooks/sdxl-base-1-0-geneval2.ipynb" download>SDXL · GenEval 2</a></li>
+            <li><a href="lectures/01_intro/project_pages/notebooks/stable-diffusion-1-5-removalbench.ipynb" download>Stable Diffusion 1.5 · RemovalBench</a></li>
+            <li><a href="lectures/01_intro/project_pages/notebooks/qwen2-5-1-5b-winogrande-math.ipynb" download>Qwen2.5 · WinoGrande &amp; MATH</a></li>
+            <li><a href="lectures/01_intro/project_pages/notebooks/sam-vit-b-lvis.ipynb" download>SAM ViT-B · LVIS</a></li>
+            <li><a href="lectures/01_intro/project_pages/notebooks/yue2-3b-wildsongbench-audiobox-pq.ipynb" download>YuE2 · WildSongBench</a></li>
+          </ul>
+        </td>
+        <td>
+          <div class="course-material-actions course-material-actions-seminar">
+            <a class="course-button course-material-link" href="https://www.kaggle.com/competitions/it-00-26-27-mod-ai-hw-01-replace-me">Competition ↗</a>
+            <a class="course-button course-button-secondary course-material-link" href="https://www.kaggle.com/code/addictedby/it00-26-27-modai-hw01-replaceme-sdxl">Notebook ↗</a>
+          </div>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+```
