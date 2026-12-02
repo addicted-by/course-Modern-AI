@@ -55,6 +55,13 @@ def registration_markup(config, project_title):
     }
 
 
+def notebook_link(notebook):
+    path = Path("notebooks") / notebook["file"]
+    if not (HERE / path).is_file():
+        raise FileNotFoundError(HERE / path)
+    return f'<a href="{escape(path.as_posix(), quote=True)}" download>Download {escape(notebook["label"])} (.ipynb)</a>'
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--require-registration", action="store_true", help="Fail if registration is not configured and enabled")
@@ -84,14 +91,16 @@ def main():
         values.update(registration_markup(registration if project.get("registration_enabled", True) else None, project["title"]))
         values["benchmark_notebook"] = ""
         if benchmark := project.get("benchmark"):
-            notebook = notebooks[benchmark]
-            path = Path("notebooks") / notebook["file"]
-            if not (HERE / path).is_file():
-                raise FileNotFoundError(HERE / path)
             values["benchmark_notebook"] = f'''
         <h3 id="benchmark-notebook">Model benchmark notebook</h3>
-        <p><a href="{escape(path.as_posix(), quote=True)}" download>Download {escape(notebook["label"])} (.ipynb)</a></p>
+        <p>{notebook_link(notebooks[benchmark])}</p>
         <p class="context">On Kaggle, import the notebook and attach the <code>replaceme-{escape(benchmark)}-env</code> dataset before running it.</p>'''
+        values["training_notebooks"] = ""
+        if training_notebooks := project.get("training_notebooks"):
+            items = "\n".join(f"<li>{notebook_link(notebook)}</li>" for notebook in training_notebooks)
+            values["training_notebooks"] = f'''
+        <h3>Training notebooks</h3>
+        <ul>{items}</ul>'''
         resources = []
         for filename, label, download in [
             ("README.md", "Project README ↗", ""),

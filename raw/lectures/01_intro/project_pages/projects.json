@@ -2,6 +2,10 @@
   {
     "id": "p01_dreambooth",
     "benchmark": "sdxl",
+    "training_notebooks": [
+      {"label": "DreamBooth Deep Dive", "file": "Dreambooth_Deep_Dive.ipynb"},
+      {"label": "Stable Diffusion DreamBooth Training", "file": "SD_dreambooth_training.ipynb"}
+    ],
     "number": 1,
     "title": "DreamBooth",
     "modality": "Image generation",

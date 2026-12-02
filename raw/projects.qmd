@@ -34,6 +34,8 @@ The capstone project is the central practical component of **Modern AI**. Studen
         <a href="https://arxiv.org/abs/2208.12242">Ruiz et al., 2022</a>
         <a href="https://arxiv.org/abs/2307.01952">SDXL</a>
         <a href="lectures/01_intro/project_pages/notebooks/sdxl-base-1-0-geneval2.ipynb" download>SDXL · GenEval 2 notebook ↓</a>
+        <a href="lectures/01_intro/project_pages/notebooks/Dreambooth_Deep_Dive.ipynb" download>DreamBooth Deep Dive ↓</a>
+        <a href="lectures/01_intro/project_pages/notebooks/SD_dreambooth_training.ipynb" download>Stable Diffusion DreamBooth Training ↓</a>
       </div>
       <a class="course-button course-button-secondary course-project-brief" href="lectures/01_intro/project_pages/p01_dreambooth.html" aria-label="Open brief for DreamBooth">Open brief →</a>
     </div>
